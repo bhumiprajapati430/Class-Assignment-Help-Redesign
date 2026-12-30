@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}Academic Services | Class Assignment Help{% endblock %}
+{% block content %}
+<section class="page-hero"><div class="container"><span class="eyebrow">OUR SERVICES</span><h1>Academic support for every step</h1><p>Explore the types of academic assistance planned for the platform.</p></div></section>
+<section class="section-pad"><div class="container"><div class="row g-4">
+<div class="col-md-4"><div class="feature-card h-100"><div class="feature-icon">01</div><h5>Assignment Guidance</h5><p>Subject-focused guidance to help you understand assignment requirements and organize your work.</p></div></div>
+<div class="col-md-4"><div class="feature-card h-100"><div class="feature-icon">02</div><h5>Project Support</h5><p>Support for academic project planning, documentation, and related coursework requirements.</p></div></div>
+<div class="col-md-4"><div class="feature-card h-100"><div class="feature-icon">03</div><h5>Research Assistance</h5><p>Help with structuring research tasks, finding a clear direction, and presenting information.</p></div></div>
+</div><div class="text-center mt-5"><a class="btn btn-primary btn-lg rounded-pill px-4" href="{% url 'orders_home' %}">Submit Your Requirements</a></div></div></section>
+{% endblock %}
